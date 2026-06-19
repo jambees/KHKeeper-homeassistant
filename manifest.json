@@ -1,0 +1,11 @@
+{
+  "domain": "khkeeper",
+  "name": "KH Keeper",
+  "version": "0.1.0",
+  "documentation": "",
+  "requirements": ["websocket-client"],
+  "dependencies": [],
+  "codeowners": [],
+  "config_flow": true,
+  "platforms": ["sensor", "button"] 
+}
